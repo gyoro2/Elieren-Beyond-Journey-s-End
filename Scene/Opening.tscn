@@ -1,0 +1,43 @@
+[gd_scene load_steps=5 format=3 uid="uid://dqurteyki72jm"]
+
+[ext_resource type="Script" path="res://Source/Scene/opening.gd" id="1_yh0xu"]
+[ext_resource type="Shader" path="res://Source/Scene/Opening.gdshader" id="3_yb8u0"]
+[ext_resource type="Texture2D" uid="uid://bopvwix4cqgpm" path="res://Source/Sprite/Video/ElierenIntro.png" id="3_yh0xu"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yh0xu"]
+shader = ExtResource("3_yb8u0")
+shader_parameter/strength = 1.0
+
+[node name="Opening" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -101.0
+offset_top = -371.0
+offset_right = -101.0
+offset_bottom = -371.0
+scale = Vector2(1.1975, 1.19828)
+script = ExtResource("1_yh0xu")
+
+[node name="BlurOverlay" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_yh0xu")
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="FadeOverlay" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 87.0
+offset_top = 321.0
+offset_right = 2007.0
+offset_bottom = 1401.0
+scale = Vector2(0.597589, 0.602787)
+texture = ExtResource("3_yh0xu")
+
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]

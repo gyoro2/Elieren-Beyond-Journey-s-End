@@ -1,0 +1,179 @@
+[gd_scene load_steps=17 format=3 uid="uid://bpvd6k7r0i3vr"]
+
+[ext_resource type="Script" path="res://Source/Scene/tutoriallist.gd" id="1_630wf"]
+[ext_resource type="Texture2D" uid="uid://ddwf1jutt5v73" path="res://Source/Sprite/Video/1.png" id="1_ja53r"]
+[ext_resource type="Texture2D" uid="uid://cbt0frlkyqopl" path="res://Source/Sprite/Video/2.png" id="2_bshl6"]
+[ext_resource type="Texture2D" uid="uid://dva8w0ajq8pj8" path="res://Source/Sprite/Video/3.png" id="3_5gf12"]
+[ext_resource type="Texture2D" uid="uid://bjabiem7ti1xk" path="res://Source/Sprite/Video/4.png" id="4_phbbg"]
+[ext_resource type="Texture2D" uid="uid://wdytq1snyu5j" path="res://Source/Sprite/Video/5.png" id="5_630wf"]
+[ext_resource type="Texture2D" uid="uid://byounjlj4lbe0" path="res://Source/Tilemap/5.png" id="6_l6djf"]
+[ext_resource type="Texture2D" uid="uid://b735uka67cx4s" path="res://Source/Sprite/Item/Outline_White/Item_White1.png" id="7_215a6"]
+[ext_resource type="Texture2D" uid="uid://bsinc6lrnjqpr" path="res://Source/Sprite/Video/6.png" id="7_dumrv"]
+[ext_resource type="Texture2D" uid="uid://ckvrgw7mu134p" path="res://Source/Sprite/Video/7.png" id="8_74adl"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="8_qrfpg"]
+[ext_resource type="Texture2D" uid="uid://b4py325w2frh8" path="res://Source/Sprite/Video/8.png" id="9_duktv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_phbbg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_630wf"]
+bg_color = Color(0.156863, 0.454902, 0.65098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_215a6"]
+bg_color = Color(0.156863, 0.454902, 0.65098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qrfpg"]
+bg_color = Color(0.45098, 0.588235, 0.921569, 0.968627)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.12437, 1.16162)
+script = ExtResource("1_630wf")
+
+[node name="Slide" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 6418.0
+offset_bottom = 722.0
+scale = Vector2(0.94656, 0.908361)
+
+[node name="TextureRect" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("1_ja53r")
+
+[node name="TextureRect2" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("2_bshl6")
+
+[node name="TextureRect3" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("3_5gf12")
+
+[node name="TextureRect4" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("4_phbbg")
+
+[node name="TextureRect6" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("6_l6djf")
+
+[node name="TextureRect7" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("7_dumrv")
+
+[node name="TextureRect8" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("8_74adl")
+
+[node name="TextureRect9" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("9_duktv")
+
+[node name="TextureRect5" type="TextureRect" parent="Slide"]
+layout_mode = 2
+texture = ExtResource("5_630wf")
+
+[node name="Dot" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 525.0
+offset_right = 679.0
+offset_bottom = 565.0
+scale = Vector2(1.43488, 0.837335)
+
+[node name="TextureRect7" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect2" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect3" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect4" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect5" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect6" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect8" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="TextureRect9" type="TextureRect" parent="Dot"]
+layout_mode = 2
+texture = ExtResource("7_215a6")
+
+[node name="Left" type="Button" parent="."]
+layout_mode = 0
+offset_left = -594.0
+offset_top = 349.0
+offset_right = 777.0
+offset_bottom = 1331.0
+scale = Vector2(0.0862695, 0.0476967)
+pivot_offset = Vector2(660.722, 196.044)
+theme_override_fonts/font = ExtResource("8_qrfpg")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/disabled = SubResource("StyleBoxFlat_phbbg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_630wf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_215a6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qrfpg")
+text = "Left"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Right" type="Button" parent="."]
+layout_mode = 0
+offset_left = 435.799
+offset_top = 341.763
+offset_right = 1870.8
+offset_bottom = 1429.76
+scale = Vector2(0.0841415, 0.0492893)
+pivot_offset = Vector2(660.722, 196.044)
+theme_override_fonts/font = ExtResource("8_qrfpg")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/disabled = SubResource("StyleBoxFlat_phbbg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_630wf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_215a6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qrfpg")
+text = "Right"
+icon_alignment = 1
+expand_icon = true
+
+[node name="Back" type="Button" parent="."]
+layout_mode = 0
+offset_left = -594.0
+offset_top = -170.0
+offset_right = 793.0
+offset_bottom = 944.0
+scale = Vector2(0.0829744, 0.0457056)
+pivot_offset = Vector2(660.722, 196.044)
+theme_override_fonts/font = ExtResource("8_qrfpg")
+theme_override_font_sizes/font_size = 500
+theme_override_styles/disabled = SubResource("StyleBoxFlat_phbbg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_630wf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_215a6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qrfpg")
+text = "Back"
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Left" to="." method="_on_left_button_pressed"]
+[connection signal="pressed" from="Right" to="." method="_on_right_button_pressed"]
+[connection signal="pressed" from="Back" to="." method="_on_back_button_pressed"]

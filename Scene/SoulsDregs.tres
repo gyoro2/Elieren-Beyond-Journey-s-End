@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponResource" load_steps=2 format=3 uid="uid://b824ylwm47v0g"]
+
+[ext_resource type="Script" path="res://Source/Scene/weapon.gd" id="1_gy05k"]
+
+[resource]
+script = ExtResource("1_gy05k")
+weapon_type = "Hex"
+name = "Souls Dregs"
+power = 7
+accuracy = 90
+is_magic = true
+weight = 6
+range = 2

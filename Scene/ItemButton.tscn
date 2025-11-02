@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ckkxd3r21skcr"]
+
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="1_d2ch3"]
+
+[node name="ItemButton" type="Button"]
+offset_right = 8.0
+offset_bottom = 8.0
+theme_override_fonts/font = ExtResource("1_d2ch3")

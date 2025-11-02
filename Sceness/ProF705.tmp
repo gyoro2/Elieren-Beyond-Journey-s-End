@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkl3dm465iql5"]
+
+[ext_resource type="Script" path="res://prologue.gd" id="1_wh3cl"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Video/SortsMillGoudy-Regular.ttf" id="2_1cbvs"]
+
+[node name="Node2D" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wh3cl")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 651.0
+
+[node name="NarrationText" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 259.0
+offset_right = 793.0
+offset_bottom = 326.0
+scale = Vector2(1.1895, 1.76399)
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="."]
+
+[node name="VoicePlayer" type="AudioStreamPlayer2D" parent="."]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(150, 30)
+layout_mode = 0
+offset_left = 992.0
+offset_top = 21.0
+offset_right = 1142.0
+offset_bottom = 61.0
+
+[node name="SkipButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cbvs")
+text = "Skip"
+
+[node name="AutoButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cbvs")
+text = "Auto"
+
+[connection signal="pressed" from="HBoxContainer/SkipButton" to="." method="_on_skip_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/AutoButton" to="." method="_on_auto_button_pressed"]

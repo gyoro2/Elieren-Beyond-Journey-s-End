@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://d04m743cgtq6n"]
+
+[ext_resource type="Script" path="res://Source/Scene/AudioManager.gd" id="1_y3yxr"]
+
+[node name="AudioManager" type="Node"]
+script = ExtResource("1_y3yxr")
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="."]
+
+[node name="SFXPlayer" type="AudioStreamPlayer2D" parent="."]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c3c6fqs84p1h7"
+path="res://.godot/imported/03 World of Mana.mp3-6cb15153c6219d493c2061dc6a6f8173.mp3str"
+
+[deps]
+
+source_file="res://Source/Sound/03 World of Mana.mp3"
+dest_files=["res://.godot/imported/03 World of Mana.mp3-6cb15153c6219d493c2061dc6a6f8173.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

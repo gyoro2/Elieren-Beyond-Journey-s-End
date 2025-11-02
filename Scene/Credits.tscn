@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://cq5464oouj4cs"]
+
+[ext_resource type="Script" path="res://Source/Scene/Credits.gd" id="1_ymmvr"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="2_4v2d4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s0vxa"]
+bg_color = Color(0.259624, 0.633978, 0.886975, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8mj3y"]
+bg_color = Color(0.527661, 0.570758, 0.886929, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ymmvr")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+z_index = 5
+layout_mode = 2
+theme_override_colors/font_color = Color(0.141176, 0.12549, 0.141176, 1)
+theme_override_fonts/font = ExtResource("2_4v2d4")
+theme_override_font_sizes/font_size = 32
+text = "                                                               Credits
+Developer:
+Carlos Piero Parhusip - 121140193
+
+Music:
+1. Yoko Shimomura - Legend of Mana (Nostalgic Song)
+2. Music by JP Soundworks https://www.youtube.com/c/JPSoundworks/
+
+Art:
+1. RPG Maker
+2. Itch.io"
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Back" type="Button" parent="."]
+offset_left = 8.0
+offset_top = 16.0
+offset_right = 78.0
+offset_bottom = 66.0
+theme_override_fonts/font = ExtResource("2_4v2d4")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/hover = SubResource("StyleBoxFlat_s0vxa")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8mj3y")
+text = "Back"
+
+[connection signal="pressed" from="Back" to="." method="_on_back_pressed"]

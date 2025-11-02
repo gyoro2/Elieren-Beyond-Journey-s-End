@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dayc0rsbhrbxv"
+path="res://.godot/imported/Event Music 1.ogg-8e49cc1130676cd5186bbe0773ef67f7.oggvorbisstr"
+
+[deps]
+
+source_file="res://Source/Sound/Event Music 1.ogg"
+dest_files=["res://.godot/imported/Event Music 1.ogg-8e49cc1130676cd5186bbe0773ef67f7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

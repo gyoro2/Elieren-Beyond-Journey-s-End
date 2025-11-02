@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b1j03bfg7uhbk"]
+
+[ext_resource type="AudioStream" uid="uid://b3xl8s6y2652l" path="res://Source/Sound/Journey of a Lifetime - Frieren_ Beyond Journey's End OST Disc 1 - 1.mp3" id="1_bvwj3"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_bvwj3")

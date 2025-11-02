@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://5up2ge5ly5ye"
+path="res://.godot/imported/Battle Music 1.ogg-d5c68f7aed6bcd01f03605ff741d2ce0.oggvorbisstr"
+
+[deps]
+
+source_file="res://Source/Sound/Battle Music 1.ogg"
+dest_files=["res://.godot/imported/Battle Music 1.ogg-d5c68f7aed6bcd01f03605ff741d2ce0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

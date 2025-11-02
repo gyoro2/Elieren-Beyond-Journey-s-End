@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3u71jrkw0con"
+path="res://.godot/imported/Afterimage OST - 04 Rubiwood  #soundtrack.mp3-1e64e280f1a26ed2aa109eab9bb694aa.mp3str"
+
+[deps]
+
+source_file="res://Source/Sound/Afterimage OST - 04 Rubiwood  #soundtrack.mp3"
+dest_files=["res://.godot/imported/Afterimage OST - 04 Rubiwood  #soundtrack.mp3-1e64e280f1a26ed2aa109eab9bb694aa.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

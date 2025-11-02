@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponResource" load_steps=2 format=3 uid="uid://pd1dccq71cyd"]
+
+[ext_resource type="Script" path="res://Source/Scene/weapon.gd" id="1_q4l4b"]
+
+[resource]
+script = ExtResource("1_q4l4b")
+weapon_type = "Sorcery"
+name = "Wisp Lance"
+power = 4
+accuracy = 90
+is_magic = true
+weight = 5
+range = 2

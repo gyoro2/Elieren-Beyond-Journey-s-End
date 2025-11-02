@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://v0x0xt6xrpdi"]
+
+[ext_resource type="AudioStream" uid="uid://b3xl8s6y2652l" path="res://Source/Music/Journey of a Lifetime - Frieren_ Beyond Journey's End OST Disc 1 - 1.mp3" id="1_uteql"]
+[ext_resource type="Script" path="res://main_menu_music.gd" id="2_etwvd"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_uteql")
+autoplay = true
+script = ExtResource("2_etwvd")

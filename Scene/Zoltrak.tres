@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponResource" load_steps=2 format=3 uid="uid://bpqm73i502dpt"]
+
+[ext_resource type="Script" path="res://Source/Scene/weapon.gd" id="1_57p5f"]
+
+[resource]
+script = ExtResource("1_57p5f")
+weapon_type = "Sorcery"
+name = "Zoltrak"
+power = 6
+accuracy = 100
+is_magic = true
+weight = 7
+range = 2

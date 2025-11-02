@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://cmy1mvkbh4otb"]
+
+[ext_resource type="Script" path="res://Source/Scene/TerrainInfoPanel.gd" id="1_6vesk"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="2_ljgvt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_58eks"]
+
+[node name="TerrainInfoPanel" type="Control"]
+custom_minimum_size = Vector2(300, 150)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6vesk")
+
+[node name="BackgroundPanel" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TerrainNameLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ljgvt")
+
+[node name="effects_label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("2_ljgvt")
+
+[node name="description_label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("2_ljgvt")
+label_settings = SubResource("LabelSettings_58eks")

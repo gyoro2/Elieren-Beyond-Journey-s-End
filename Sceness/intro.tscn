@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://ioeiquycqr8a"]
+
+[ext_resource type="VideoStream" path="res://Source/Video/Elieren Intro.ogv" id="1_6yrsm"]
+[ext_resource type="Script" path="res://video_stream_player.gd" id="1_43hxr"]
+
+[node name="Node2D" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 654.0
+stream = ExtResource("1_6yrsm")
+autoplay = true
+expand = true
+script = ExtResource("1_43hxr")

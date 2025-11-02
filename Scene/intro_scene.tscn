@@ -1,0 +1,90 @@
+[gd_scene load_steps=7 format=3 uid="uid://c65181067ebdt"]
+
+[ext_resource type="Script" path="res://intro_scene.gd" id="1_5g8p6"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="2_0jmrn"]
+[ext_resource type="Texture2D" uid="uid://cp3gnbt1ifkru" path="res://Source/Sprite/Background/Meadow.png" id="3_q7063"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b085f"]
+bg_color = Color(0, 0, 0, 0.501961)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6cu32"]
+content_margin_left = 20.0
+content_margin_top = 10.0
+content_margin_right = 20.0
+content_margin_bottom = 10.0
+bg_color = Color(0, 0, 0, 0.501961)
+
+[sub_resource type="GDScript" id="GDScript_xlpmr"]
+script/source = "extends RichTextLabel
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="IntroScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_5g8p6")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_direction = 1
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.15339, 0.87791)
+texture = ExtResource("3_q7063")
+
+[node name="TextBox" type="Panel" parent="."]
+custom_minimum_size = Vector2(800, 200)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 6.5625
+anchor_top = 4.95
+anchor_right = 25.9375
+anchor_bottom = 9.45
+offset_left = -12.5
+offset_top = -20.0
+offset_right = 12.5
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(0.808911, 1.17165)
+theme_override_styles/panel = SubResource("StyleBoxFlat_b085f")
+metadata/_edit_use_anchors_ = true
+
+[node name="LabelText" type="RichTextLabel" parent="TextBox"]
+clip_contents = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.998962, 1.00472)
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/normal_font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_6cu32")
+fit_content = true
+scroll_active = false
+script = SubResource("GDScript_xlpmr")
+
+[node name="NextButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 9.00001
+offset_right = 58.0
+offset_bottom = 40.0
+scale = Vector2(2.58693, 2.06078)
+theme_override_fonts/font = ExtResource("2_0jmrn")
+text = "Next"
+autowrap_mode = 3
+
+[node name="Timer" type="Timer" parent="."]

@@ -1,0 +1,51 @@
+[gd_scene load_steps=4 format=3 uid="uid://bkl3dm465iql5"]
+
+[ext_resource type="Script" path="res://prologue.gd" id="1_wh3cl"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Video/SortsMillGoudy-Regular.ttf" id="2_1cbvs"]
+[ext_resource type="AudioStream" uid="uid://nkprvh256o0s" path="res://Source/Music/videoplayback.ogg" id="2_gy7j1"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_wh3cl")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 651.0
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_gy7j1")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(150, 30)
+layout_mode = 0
+offset_left = 1054.0
+offset_top = 21.0
+offset_right = 1204.0
+offset_bottom = 61.0
+
+[node name="SkipButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_1cbvs")
+text = "Skip"
+
+[node name="NarrationText" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 198.0
+offset_right = 736.0
+offset_bottom = 414.0
+scale = Vector2(1.50081, 1.42293)
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("2_1cbvs")
+theme_override_font_sizes/normal_font_size = 24
+bbcode_enabled = true
+text = "\"Far from here, there is a wizard who joined the hero party. They called her Elieren.\",
+\"This party successfully defeated the demon king.\",
+\"After defeating the demon, the party disbanded. And here we are.\",
+\"Elieren will look for a new journey of her own.\""
+scroll_active = false
+tab_size = 20
+
+[connection signal="pressed" from="HBoxContainer/SkipButton" to="." method="_on_skip_button_pressed"]

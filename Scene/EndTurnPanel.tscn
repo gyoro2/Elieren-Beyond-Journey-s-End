@@ -1,0 +1,53 @@
+[gd_scene load_steps=3 format=3 uid="uid://drw2riikpnbkj"]
+
+[ext_resource type="Script" path="res://Source/Scene/EndTurnPanel.gd" id="1_cfxj6"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="2_m2r1a"]
+
+[node name="EndTurnPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cfxj6")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.08163, 0.870968)
+
+[node name="EndTurnButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "End Turn"
+
+[node name="BackToMenuButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "Back To Menu"
+
+[node name="CancelButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "Cancel"
+
+[node name="BtnMinimax" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "Minimax"
+
+[node name="BtnMinimaxApprox" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "Minimax Approximation"
+
+[node name="BtnAlphaBetaPruning" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_m2r1a")
+text = "Alpha Beta Pruning"
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer"]
+layout_mode = 2

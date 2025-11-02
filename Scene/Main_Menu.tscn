@@ -1,0 +1,93 @@
+[gd_scene load_steps=12 format=3 uid="uid://il1htqpical5"]
+
+[ext_resource type="Script" path="res://Source/Scene/mainmenu.gd" id="1_08anl"]
+[ext_resource type="Texture2D" uid="uid://c5jfs2m5sjvre" path="res://Source/Sprite/Video/Elieren Main Menu.jpg" id="2_kcgas"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="3_2ewq8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hvnkk"]
+bg_color = Color(0.259624, 0.633978, 0.886975, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_08anl"]
+bg_color = Color(0.527661, 0.570758, 0.886929, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gqvgd"]
+bg_color = Color(0.258824, 0.635294, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0a7pk"]
+bg_color = Color(0.258824, 0.635294, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ewq8"]
+bg_color = Color(0.529412, 0.572549, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0dckw"]
+bg_color = Color(0.258824, 0.635294, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ieqaf"]
+bg_color = Color(0.258824, 0.635294, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8hkff"]
+bg_color = Color(0.529412, 0.572549, 0.886275, 1)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_top = 7.0
+offset_right = 86.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.14156, 1.12912)
+script = ExtResource("1_08anl")
+
+[node name="ElierenMainMenu" type="Sprite2D" parent="."]
+position = Vector2(627, 352)
+scale = Vector2(0.643319, 0.651134)
+texture = ExtResource("2_kcgas")
+
+[node name="BoxMenu" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 455.0
+offset_top = 311.0
+offset_right = 655.0
+offset_bottom = 419.0
+scale = Vector2(1.69418, 1.8196)
+alignment = 1
+
+[node name="NewJourney" type="Button" parent="BoxMenu"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2ewq8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hvnkk")
+theme_override_styles/normal = SubResource("StyleBoxFlat_08anl")
+text = "New Journey"
+
+[node name="Tutorial" type="Button" parent="BoxMenu"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2ewq8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gqvgd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0a7pk")
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ewq8")
+text = "Tutorial"
+
+[node name="Exit" type="Button" parent="BoxMenu"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_2ewq8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0dckw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ieqaf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8hkff")
+text = "Exit"
+
+[node name="Credits" type="Button" parent="."]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 605.0
+offset_right = 191.0
+offset_bottom = 677.0
+theme_override_fonts/font = ExtResource("3_2ewq8")
+theme_override_font_sizes/font_size = 37
+theme_override_styles/hover = SubResource("StyleBoxFlat_0dckw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ieqaf")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8hkff")
+text = "Credits"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3 uid="uid://fbhlv1eaqsbn"]
+
+[ext_resource type="Script" path="res://Source/Scene/itemresource.gd" id="1_lvtg5"]
+
+[resource]
+script = ExtResource("1_lvtg5")
+item_name = "Sanguine Flask"
+description = "A tarnished glass flask filled with a dull crimson glow.Its power is faint, but in desperate hands, even faint hope can sustain.Used by lowborn pilgrims on their final journey."
+heal_amount = 10
+max_uses = 3
+is_consumable = true

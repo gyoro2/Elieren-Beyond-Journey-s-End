@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b3xl8s6y2652l"
+path="res://.godot/imported/Journey of a Lifetime - Frieren_ Beyond Journey's End OST Disc 1 - 1.mp3-c6099b78eb0f3ba7137b647fa7805f26.mp3str"
+
+[deps]
+
+source_file="res://Source/Sound/Journey of a Lifetime - Frieren_ Beyond Journey's End OST Disc 1 - 1.mp3"
+dest_files=["res://.godot/imported/Journey of a Lifetime - Frieren_ Beyond Journey's End OST Disc 1 - 1.mp3-c6099b78eb0f3ba7137b647fa7805f26.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

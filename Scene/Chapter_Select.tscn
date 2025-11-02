@@ -1,0 +1,76 @@
+[gd_scene load_steps=6 format=3 uid="uid://dfm560184winc"]
+
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="1_qr5jt"]
+[ext_resource type="Script" path="res://Source/Scene/Chapter_Select.gd" id="1_r21pb"]
+[ext_resource type="Texture2D" uid="uid://c5jfs2m5sjvre" path="res://Source/Sprite/Video/Elieren Main Menu.jpg" id="2_axypl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cg3ga"]
+bg_color = Color(0.259624, 0.633978, 0.886975, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7c42r"]
+bg_color = Color(0.527661, 0.570758, 0.886929, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.16924, 1.15477)
+script = ExtResource("1_r21pb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+z_index = 1
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 0
+offset_left = 364.34
+offset_top = 342.926
+offset_right = 764.34
+offset_bottom = 455.926
+scale = Vector2(1.27922, 1.66956)
+pivot_offset = Vector2(100, 100)
+theme_override_constants/separation = 20
+
+[node name="Chapter1" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qr5jt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cg3ga")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7c42r")
+text = "Chapter 1"
+
+[node name="Chapter2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qr5jt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cg3ga")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7c42r")
+text = "Chapter 2"
+
+[node name="Chapter3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qr5jt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cg3ga")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7c42r")
+text = "Chapter 3"
+
+[node name="Back" type="Button" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.032
+offset_left = 20.0
+offset_top = 14.0
+offset_right = 78.0
+offset_bottom = 34.264
+theme_override_fonts/font = ExtResource("1_qr5jt")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/hover = SubResource("StyleBoxFlat_cg3ga")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7c42r")
+text = "Back"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(585.852, 331.669)
+scale = Vector2(0.609214, 0.619102)
+texture = ExtResource("2_axypl")

@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3 uid="uid://34jsi5qneabu"]
+
+[ext_resource type="Script" path="res://Source/Scene/BattleForecastUI.gd" id="1_0rm0n"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Sprite/Video/SortsMillGoudy-Regular.ttf" id="2_ck0aq"]
+
+[node name="BattleForecastUI" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0rm0n")
+
+[node name="MainHBox" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 110.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AttackerPanel" type="PanelContainer" parent="MainHBox"]
+layout_mode = 2
+size_flags_vertical = 9
+
+[node name="AttackerBackground" type="ColorRect" parent="MainHBox/AttackerPanel"]
+layout_mode = 2
+
+[node name="AttackerVBox" type="VBoxContainer" parent="MainHBox/AttackerPanel"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="NameLabel" type="Label" parent="MainHBox/AttackerPanel/AttackerVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="HPLabel" type="Label" parent="MainHBox/AttackerPanel/AttackerVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="DamageLabel" type="Label" parent="MainHBox/AttackerPanel/AttackerVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="HitLabel" type="Label" parent="MainHBox/AttackerPanel/AttackerVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="DefenderPanel" type="PanelContainer" parent="MainHBox"]
+layout_mode = 2
+size_flags_vertical = 9
+
+[node name="DefenderBackground" type="ColorRect" parent="MainHBox/DefenderPanel"]
+layout_mode = 2
+
+[node name="DefenderVBox" type="VBoxContainer" parent="MainHBox/DefenderPanel"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="NameLabel" type="Label" parent="MainHBox/DefenderPanel/DefenderVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="HPLabel" type="Label" parent="MainHBox/DefenderPanel/DefenderVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="DamageLabel" type="Label" parent="MainHBox/DefenderPanel/DefenderVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")
+
+[node name="HitLabel" type="Label" parent="MainHBox/DefenderPanel/DefenderVBox"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ck0aq")

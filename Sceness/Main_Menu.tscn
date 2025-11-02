@@ -1,0 +1,115 @@
+[gd_scene load_steps=13 format=3 uid="uid://c5tuo32s02pnu"]
+
+[ext_resource type="Texture2D" uid="uid://c5jfs2m5sjvre" path="res://Source/Video/Elieren Main Menu.jpg" id="1_dgv0s"]
+[ext_resource type="Script" path="res://main_menu.gd" id="1_f45ut"]
+[ext_resource type="FontFile" uid="uid://koapiuyjsynb" path="res://Source/Video/SortsMillGoudy-Regular.ttf" id="2_fj2rk"]
+[ext_resource type="AudioStream" uid="uid://b431ui4p1b0ny" path="res://Source/Video/90s-game-ui-6-185099.mp3" id="4_yrjpp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v8egh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cow8"]
+bg_color = Color(0.364706, 0.678431, 0.886275, 1)
+border_color = Color(0.0823529, 0.262745, 0.376471, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ypmme"]
+bg_color = Color(0.156863, 0.454902, 0.65098, 1)
+border_color = Color(0.105882, 0.309804, 0.447059, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_esdoe"]
+bg_color = Color(0.451219, 0.588018, 0.92235, 0.968627)
+border_color = Color(0.174, 0.87, 0.87, 1)
+
+[sub_resource type="GDScript" id="GDScript_ypwbl"]
+script/source = "extends Control
+
+func _on_start_button_pressed():
+	get_tree().change_scene_to_file(\"res://Level1.tscn\") # ganti dengan scene gameplay kamu
+
+func _on_quit_button_pressed():
+	get_tree().quit()
+"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0uab1"]
+bg_color = Color(0.364706, 0.678431, 0.886275, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uy7b5"]
+bg_color = Color(0.156863, 0.454902, 0.65098, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_66xjc"]
+bg_color = Color(0.45098, 0.588235, 0.921569, 0.968627)
+
+[node name="Node2D" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_f45ut")
+
+[node name="ElierenMainMenu" type="Sprite2D" parent="."]
+position = Vector2(576.5, 324)
+scale = Vector2(0.599479, 0.6)
+texture = ExtResource("1_dgv0s")
+
+[node name="New Journey" type="Button" parent="."]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 290.0
+offset_right = 720.0
+offset_bottom = 375.0
+theme_override_fonts/font = ExtResource("2_fj2rk")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/disabled = SubResource("StyleBoxFlat_v8egh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cow8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ypmme")
+theme_override_styles/normal = SubResource("StyleBoxFlat_esdoe")
+text = "New Journey"
+
+[node name="Tutorial" type="Button" parent="."]
+layout_mode = 0
+offset_left = 443.0
+offset_top = 408.0
+offset_right = 723.0
+offset_bottom = 493.0
+theme_override_fonts/font = ExtResource("2_fj2rk")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/disabled = SubResource("StyleBoxFlat_v8egh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cow8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ypmme")
+theme_override_styles/normal = SubResource("StyleBoxFlat_esdoe")
+text = "Tutorial"
+
+[node name="Exit" type="Button" parent="."]
+layout_mode = 0
+offset_left = 443.0
+offset_top = 523.0
+offset_right = 723.0
+offset_bottom = 608.0
+theme_override_fonts/font = ExtResource("2_fj2rk")
+theme_override_font_sizes/font_size = 29
+theme_override_styles/disabled = SubResource("StyleBoxFlat_v8egh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cow8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ypmme")
+theme_override_styles/normal = SubResource("StyleBoxFlat_esdoe")
+text = "Exit"
+script = SubResource("GDScript_ypwbl")
+
+[node name="ClickSFX" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_yrjpp")
+
+[node name="AlgorithmSelect" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 927.0
+offset_top = 20.0
+offset_right = 1059.0
+offset_bottom = 60.0
+
+[node name="AlgorithmOption" type="OptionButton" parent="AlgorithmSelect"]
+layout_mode = 2
+theme_override_colors/icon_normal_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_fj2rk")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/hover = SubResource("StyleBoxFlat_0uab1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_uy7b5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_66xjc")
+
+[connection signal="pressed" from="New Journey" to="." method="_on_new_journey_pressed"]
+[connection signal="pressed" from="Tutorial" to="." method="_on_tutorial_pressed"]
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]

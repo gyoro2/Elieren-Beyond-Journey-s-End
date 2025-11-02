@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponResource" load_steps=2 format=3 uid="uid://b588huahjnqh2"]
+
+[ext_resource type="Script" path="res://Source/Scene/weapon.gd" id="1_75ob4"]
+
+[resource]
+script = ExtResource("1_75ob4")
+weapon_type = "Bow"
+name = "BlackBow"
+power = 5
+accuracy = 90
+is_magic = false
+weight = 5
+range = 1

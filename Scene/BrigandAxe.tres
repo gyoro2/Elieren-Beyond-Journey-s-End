@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="WeaponResource" load_steps=2 format=3 uid="uid://c0jq8lt3j8sy6"]
+
+[ext_resource type="Script" path="res://Source/Scene/weapon.gd" id="1_fcwt1"]
+
+[resource]
+script = ExtResource("1_fcwt1")
+weapon_type = "Axe"
+name = "Brigand Axe"
+power = 7
+accuracy = 90
+is_magic = false
+weight = 10
+range = 1
